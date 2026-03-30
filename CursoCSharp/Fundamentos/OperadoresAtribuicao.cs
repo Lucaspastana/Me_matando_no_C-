@@ -6,13 +6,24 @@ using System.Threading.Tasks;
 
 namespace CursoCSharp.Fundamentos
 {
-    internal class OperadoresAtribuicao
+     class OperadoresAtribuicao
     {
-        public static void Esxecutar()
+        public static void Executar()
         {
             var num1 = 3;
-            num1 += 10;
-             
+            num1 += 10;  // num1 = num1 + 10
+            num1 -= 3; // num1 = num1 - 3
+            num1 *= 5;  // num1 = num1 * 5
+            num1 /= 2; // num1 = num1 /2
+
+            Console.Write(num1);
+
+            dynamic c = new System.Dynamic.ExpandoObject();
+            c.nome = "Lucas";
+            dynamic d = c;
+            d.nome = "Fernanda";
+
+            Console.WriteLine(c.nome);
         }
     }
 }

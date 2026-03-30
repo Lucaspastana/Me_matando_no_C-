@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 
 using CursoCSharp.Fundamentos;
-
+using CursoCSharp.EstruturasDeControle;
 namespace CursoCSharp {
     class Program {
         static void Main(string[] args) {
@@ -20,8 +20,10 @@ namespace CursoCSharp {
                 {"Operadores Relacionais- Fundamentos ", OperadoresRelacionais.Executar},
                 {"Operadores Logicos Relacionais- Fundamentos ", OperadoresLogicos.Executar},
                 {"Operadores de Atribuiçao- Fundamentos ", OperadoresAtribuicao.Executar},
+                {"Operador Ternario- Fundamentos ", OperadorTernario .Executar},
 
-
+                //ESTRUTURAS DE CONTROLE 
+                {"Estruturas de controle ",EstruturaIf.Executar},
             });
 
             central.SelecionarEExecutar();

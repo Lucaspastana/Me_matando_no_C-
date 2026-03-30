@@ -32,6 +32,9 @@
     <ErrorReport>prompt</ErrorReport>
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject>CursoCSharp.Program</StartupObject>
+  </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
     <Reference Include="System.Core" />
@@ -44,6 +47,7 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="CentralDeExercicios.cs" />
+    <Compile Include="EstruturasDeControle\EstruturaIf.cs" />
     <Compile Include="Fundamentos\Comentarios.cs" />
     <Compile Include="Fundamentos\Convercao.cs" />
     <Compile Include="Fundamentos\FormatandoNumero.cs" />
@@ -52,8 +56,11 @@
     <Compile Include="Fundamentos\LendoDados.cs" />
     <Compile Include="Fundamentos\NotacaoPonto.cs" />
     <Compile Include="Fundamentos\OperadoresAritmetico.cs" />
+    <Compile Include="Fundamentos\OperadoresAtribuicao.cs" />
     <Compile Include="Fundamentos\OperadoresLogicos.cs" />
     <Compile Include="Fundamentos\OperadoresRelacionais.cs" />
+    <Compile Include="Fundamentos\OperadoresUnarios.cs" />
+    <Compile Include="Fundamentos\OperadorTernario.cs" />
     <Compile Include="Fundamentos\PrimeiroPrograma.cs" />
     <Compile Include="Fundamentos\VariaveisEConstantes.cs" />
     <Compile Include="Program.cs" />

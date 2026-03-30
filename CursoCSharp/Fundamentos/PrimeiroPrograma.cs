@@ -11,6 +11,8 @@ namespace CursoCSharp.Fundamentos
         public static void Executar()
         {
             Console.WriteLine("Primeiro Programa");
+
+
         }
     }
 }

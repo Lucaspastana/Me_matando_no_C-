@@ -11,7 +11,7 @@ namespace CursoCSharp.Fundamentos
         public static void Executar()
         {
             var preco = 10000.0;
-            var imposto = 355;
+            var imposto = 355;  
             var desconto = 0.1;
 
             double total = preco + imposto;
