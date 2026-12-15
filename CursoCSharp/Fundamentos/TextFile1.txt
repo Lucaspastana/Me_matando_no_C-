@@ -1,0 +1,5 @@
+﻿capcuts 
+
+ctrl + k + u // descomentar
+ctrl + k + c // comentar
+ctrl + k + d // arrumar código
